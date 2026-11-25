@@ -16,3 +16,22 @@
 - Method names are lowerCamelCase. A method with the same name as its class looks like a constructor.
 - `javac` compiles `.java` source into `.class` bytecode, and `java` runs it on the JVM. `java File.java` does both in one step for single files.
 - Build output (`out/`, `*.class`) and `.DS_Store` belong in `.gitignore`.
+
+## Q02 – About Me
+
+**What I asked**
+- I think I messed up my About Me program. Can you help me through it?
+- I don't fully understand the static vs. non-static error.
+- How do I do a new line in Java (like `\n` in Python)?
+- What do I do about the decompiled `.class` files?
+- Why isn't the IntelliJ run button lighting up?
+
+**What I learnt**
+- Every piece joined into a string needs a `+` between it and the next piece. One missing `+` can cause several confusing errors on the same line.
+- Variables declared outside `main` are fields that belong to an object. `main` is `static` (no object exists), so it can't use them. For now, declare variables inside `main`.
+- In Python terms: a field is like `self.name`. You need an object (`AboutMe()`) before you can read it.
+- `+` joins strings exactly as written, so spaces go inside the quotes (`"My name is "`).
+- A `double` always prints with a decimal (`181.0`).
+- `\n` works in Java too. `println` adds a newline and `print` doesn't. In `printf`, use `%n`.
+- Running `javac` without `-d` puts the `.class` next to the source. Delete it, or use `java File.java` / `javac -d out`. IntelliJ shows `.class` files "decompiled" back into readable code.
+- The ▶ button only appears once `src` is marked as a Sources Root (blue folder). In `.idea/*.iml`, `$MODULE_DIR$` means the project folder.
