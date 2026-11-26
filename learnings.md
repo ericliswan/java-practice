@@ -35,3 +35,16 @@
 - `\n` works in Java too. `println` adds a newline and `print` doesn't. In `printf`, use `%n`.
 - Running `javac` without `-d` puts the `.class` next to the source. Delete it, or use `java File.java` / `javac -d out`. IntelliJ shows `.class` files "decompiled" back into readable code.
 - The ▶ button only appears once `src` is marked as a Sources Root (blue folder). In `.idea/*.iml`, `$MODULE_DIR$` means the project folder.
+
+## Q03 – Simple Calculator
+
+**What I asked**
+- Can you check my Q03?
+- Is my bonus (getting `3.4` instead of `3`) right?
+
+**What I learnt**
+- `int / int` gives an `int`. Java drops the decimal (it doesn't round), so `17 / 5` is `3`.
+- `%` gives the remainder: `17 % 5` is `2`.
+- `double quotient = a / b;` still gives `3.0`. The right side is calculated first as ints, and only then stored in the `double`.
+- A cast like `(double) a` converts a value for one calculation. `(double) a / b` gives `3.4`, because a double divided by an int is a double.
+- Bracket placement matters: `(double) (a / b)` divides as ints first, so it's still `3.0`.
