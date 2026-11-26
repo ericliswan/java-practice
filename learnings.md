@@ -98,3 +98,18 @@
 - `nextInt()` leaves the Enter behind, so a `nextLine()` right after it returns `""`. Add an extra `scanner.nextLine();` to use up the Enter.
 - In IntelliJ, you type input into the Run panel at the bottom.
 - A warning that the Scanner is never closed can be ignored for small programs.
+
+## Q07 – Area of a Rectangle
+
+**What I asked**
+- Can you check my Q07?
+- Why does casting `(double) scanner.nextInt()` still crash on `2.5`?
+- Does `nextDouble()` read ints as well?
+
+**What I learnt**
+- Read the question fully: it asked for area *and* perimeter. The perimeter is `2 * height + 2 * width`.
+- `nextInt()` crashes with `InputMismatchException` on decimals like `2.5`.
+- Casting the result, as in `(double) scanner.nextInt()`, doesn't help. `nextInt()` runs first and crashes before the cast happens. The method decides how input is read. A cast only converts the value afterwards.
+- `nextDouble()` reads decimals, and whole numbers too (`4` becomes `4.0`). That's widening: an `int` always fits in a `double`, but not the other way around.
+- Once `nextDouble()` returns a `double`, `(double)` in front of it is a redundant cast.
+- Use `nextDouble()` when decimals make sense (lengths, prices) and `nextInt()` for whole numbers (ages, counts, menu choices).
