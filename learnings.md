@@ -113,3 +113,12 @@
 - `nextDouble()` reads decimals, and whole numbers too (`4` becomes `4.0`). That's widening: an `int` always fits in a `double`, but not the other way around.
 - Once `nextDouble()` returns a `double`, `(double)` in front of it is a redundant cast.
 - Use `nextDouble()` when decimals make sense (lengths, prices) and `nextInt()` for whole numbers (ages, counts, menu choices).
+
+## Q08 – Age in Days
+
+**What I asked**
+- Can you check my Q08?
+
+**What I learnt**
+- Age is a whole number, so `nextInt()` and `int` are the right choice. Typing `18.5` crashes it, which is fine for an age in years.
+- `365 * age` is a rough answer because it ignores leap years. `365.25` would be closer, but then the result has to be a `double`.
