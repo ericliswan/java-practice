@@ -29,7 +29,7 @@
 **What I learnt**
 - Every piece joined into a string needs a `+` between it and the next piece. One missing `+` can cause several confusing errors on the same line.
 - Variables declared outside `main` are fields that belong to an object. `main` is `static` (no object exists), so it can't use them. For now, declare variables inside `main`.
-- In Python terms: a field is like `self.name`. You need an object (`AboutMe()`) before you can read it.
+- In Python terms: a field is like `self.name`. You need an object (`Q02AboutMe()`) before you can read it.
 - `+` joins strings exactly as written, so spaces go inside the quotes (`"My name is "`).
 - A `double` always prints with a decimal (`181.0`).
 - `\n` works in Java too. `println` adds a newline and `print` doesn't. In `printf`, use `%n`.
@@ -62,6 +62,6 @@
 - Int division can hide inside formulas. `C * 9 / 5` with ints works for 0, 100 and -40 but gives `98` instead of `98.6` for 37. Using `double` variables fixes it without a cast.
 - Variables are lowerCamelCase (`celsius`, `c`). Uppercase names are for constants.
 - `°` (degree, ⌥⇧8) is not the same as `º` (ordinal, ⌥0).
-- `javac` takes a file path, but classic `java` takes a class name: `java -cp src answers.TemperatureConverter`. `-cp` says where classes start, and the name includes the package, with no `.class`.
+- `javac` takes a file path, but classic `java` takes a class name: `java -cp src answers.Q04TemperatureConverter`. `-cp` says where classes start, and the name includes the package, with no `.class`.
 - `(wrong name: ...)` means the class's package doesn't match the name I asked for.
 - `.class` files don't update when I edit the `.java` file. I have to re-run `javac`, or use one-step `java File.java`.

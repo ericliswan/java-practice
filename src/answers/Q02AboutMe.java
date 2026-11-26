@@ -1,6 +1,6 @@
 package answers;
 
-public class AboutMe {
+public class Q02AboutMe {
 
     public static void main(String[] args) {
         String name = "Eric";

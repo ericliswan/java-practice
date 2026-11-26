@@ -9,5 +9,5 @@ My log of learning Java basics, one question at a time.
 Run any answer with:
 
 ```bash
-java src/answers/HelloWorld.java
+java src/answers/Q01HelloWorld.java
 ```

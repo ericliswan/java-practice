@@ -1,7 +1,7 @@
 # Java Practice Questions
 
-Put each answer in `answers/` as its own file, e.g. `answers/Q01_HelloWorld.java`.
-Run a single file with: `java answers/Q01_HelloWorld.java`
+Put each answer in `src/answers/` as its own file named `QNN<Title>.java`, e.g. `src/answers/Q01HelloWorld.java`.
+Run a single file with: `java src/answers/Q01HelloWorld.java`
 
 ---
 

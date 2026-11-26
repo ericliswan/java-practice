@@ -1,6 +1,6 @@
 package answers;
 
-public class SimpleCalculator {
+public class Q03SimpleCalculator {
     public static void main(String[] args) {
         int a = 17;
         int b = 5;

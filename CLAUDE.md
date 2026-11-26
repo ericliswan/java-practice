@@ -1,6 +1,6 @@
 # Java practice repo
 
-The user is learning Java basics by working through `questions.md`. Answers go in `src/answers/` (package `answers`).
+The user is learning Java basics by working through `questions.md`. Answers go in `src/answers/` (package `answers`), one class per question named `QNN<Title>` (e.g. `Q01HelloWorld`).
 
 ## Workflow
 1. The user writes their own implementation of a question and asks Claude for feedback.
