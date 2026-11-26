@@ -82,3 +82,19 @@
 - Swap without a temp using a sum: `x = x + y; y = x - y; x = x - y;`. `x` briefly holds both numbers. Writing out a table of the values after each line makes it click.
 - In real code, prefer the `temp` version because it's clearer. The `+`/`-` trick is a puzzle.
 - IntelliJ's "Suspicious name combination" is a warning (yellow), not an error (red). It flags `x = y` because x/y usually mean coordinates. Here it's on purpose, so ignore it, or suppress it with ⌥↩.
+
+## Q06 – Greeting
+
+**What I asked**
+- I don't know anything about `Scanner`. How does it work?
+- Can you check my Q06?
+
+**What I learnt**
+- `Scanner` reads what the user types, like Python's `input()`. It needs `import java.util.Scanner;` under the `package` line.
+- `Scanner scanner = new Scanner(System.in);` creates one that reads from the keyboard. `System.in` is the input version of `System.out`. Create it once and reuse it.
+- Java doesn't print the prompt for you. Use `print` (not `println`) first, so the user types on the same line.
+- The method you call picks the type: `nextLine()` gives a whole line as a `String`, `next()` one word, `nextInt()` an `int`, and `nextDouble()` a `double`.
+- Typing the wrong type (e.g. `hello` into `nextInt()`) crashes with `InputMismatchException`.
+- `nextInt()` leaves the Enter behind, so a `nextLine()` right after it returns `""`. Add an extra `scanner.nextLine();` to use up the Enter.
+- In IntelliJ, you type input into the Run panel at the bottom.
+- A warning that the Scanner is never closed can be ignored for small programs.
