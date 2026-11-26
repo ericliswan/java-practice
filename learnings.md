@@ -133,3 +133,17 @@
 - `number % 2 == 0` means even. `%` gives the remainder after dividing by 2.
 - Check `== 0`, not `== 1`. In Java, `-3 % 2` is `-1`, so `== 1` would call negative odd numbers even.
 - Read the question: "Read an integer" means `Scanner`, not a hardcoded value. Test with several inputs, including `0` and negatives.
+
+## Q10 – Biggest of Three
+
+**What I asked**
+- Can you check my Q10? (It said `1` was the largest of `5 5 1`.)
+- Is it right after the fix and tidying the brackets?
+
+**What I learnt**
+- `else if` adds more branches: Java checks each condition in order and runs the first one that's true. `else` runs only if none match.
+- `&&` means "and": both sides must be true.
+- `>` is "strictly greater", so with a tie (`5 5 1`) neither 5 is greater than the other, and everything falls through to `else`. `>=` fixes it.
+- Test ties and negatives, not just three different numbers.
+- Comparisons (`>=`) happen before `&&`, so `a >= b && a >= c` needs no extra brackets. Keep the bracket style consistent.
+- ⌥⌘L in IntelliJ reformats code (indentation, blank lines).
