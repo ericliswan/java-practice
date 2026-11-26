@@ -9,6 +9,7 @@ The user is learning Java basics by working through `questions.md`. Answers go i
    - **What I asked**: the questions the user asked Claude during that question (setup, syntax, concept questions, all of it).
    - **What I learnt**: the concepts and fixes they took away.
    Keep entries short, in plain language, newest at the bottom. Use the existing entries as the format.
+   Commit in two steps: the answer file first (`QNN: <Title>`), then the learnings (`Add QNN learnings`). Don't push unless asked.
 
 ## Git & GitHub
 - No Claude attribution anywhere: no `Co-Authored-By: Claude` trailers in commits, and no "Generated with Claude Code" lines in PRs, issues, or comments.
