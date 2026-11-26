@@ -122,3 +122,14 @@
 **What I learnt**
 - Age is a whole number, so `nextInt()` and `int` are the right choice. Typing `18.5` crashes it, which is fine for an age in years.
 - `365 * age` is a rough answer because it ignores leap years. `365.25` would be closer, but then the result has to be a `double`.
+
+## Q09 – Even or Odd
+
+**What I asked**
+- Can you check my Q09? (I'd hardcoded `7` instead of reading input.)
+
+**What I learnt**
+- `if (condition) { ... } else { ... }`: the condition goes in brackets, and each branch goes in curly braces.
+- `number % 2 == 0` means even. `%` gives the remainder after dividing by 2.
+- Check `== 0`, not `== 1`. In Java, `-3 % 2` is `-1`, so `== 1` would call negative odd numbers even.
+- Read the question: "Read an integer" means `Scanner`, not a hardcoded value. Test with several inputs, including `0` and negatives.
