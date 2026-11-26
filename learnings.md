@@ -48,3 +48,20 @@
 - `double quotient = a / b;` still gives `3.0`. The right side is calculated first as ints, and only then stored in the `double`.
 - A cast like `(double) a` converts a value for one calculation. `(double) a / b` gives `3.4`, because a double divided by an int is a double.
 - Bracket placement matters: `(double) (a / b)` divides as ints first, so it's still `3.0`.
+
+## Q04 – Temperature Converter
+
+**What I asked**
+- Python has `input()`. How do I do that in Java, and do I need it for Q04?
+- Can you check my Q04?
+- Why do `java src/answers/TemperatureConverter.class` and `java src/answers/TemperatureConverter` fail after `javac`?
+
+**What I learnt**
+- Q04 doesn't need input. Hardcode the value in a variable and change it to test.
+- Java's `input()` is `Scanner` (`import java.util.Scanner;`). You pick the type when you read (`nextLine()`, `nextInt()`, `nextDouble()`), and you print the prompt yourself with `print`.
+- Int division can hide inside formulas. `C * 9 / 5` with ints works for 0, 100 and -40 but gives `98` instead of `98.6` for 37. Using `double` variables fixes it without a cast.
+- Variables are lowerCamelCase (`celsius`, `c`). Uppercase names are for constants.
+- `°` (degree, ⌥⇧8) is not the same as `º` (ordinal, ⌥0).
+- `javac` takes a file path, but classic `java` takes a class name: `java -cp src answers.TemperatureConverter`. `-cp` says where classes start, and the name includes the package, with no `.class`.
+- `(wrong name: ...)` means the class's package doesn't match the name I asked for.
+- `.class` files don't update when I edit the `.java` file. I have to re-run `javac`, or use one-step `java File.java`.
