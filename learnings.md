@@ -65,3 +65,20 @@
 - `javac` takes a file path, but classic `java` takes a class name: `java -cp src answers.Q04TemperatureConverter`. `-cp` says where classes start, and the name includes the package, with no `.class`.
 - `(wrong name: ...)` means the class's package doesn't match the name I asked for.
 - `.class` files don't update when I edit the `.java` file. I have to re-run `javac`, or use one-step `java File.java`.
+
+## Q05 – Swap Two Variables
+
+**What I asked**
+- What's up with my Q05? (It ran but printed nothing.)
+- Python swaps with tuples (`x, y = y, x`). Does Java have anything like that?
+- Why does IntelliJ say "`y` should probably not be assigned to `x`"?
+- How do I swap without introducing new variables?
+
+**What I learnt**
+- To swap with a third variable, save one value first: `temp = x; x = y; y = temp;`. Without `temp`, `x = y` would overwrite `x` and lose it.
+- Print the result, or you can't tell the program worked.
+- Java has no tuples or unpacking, so there's no `x, y = y, x`. `temp` is the normal way to swap.
+- A `swap(x, y)` method can't swap `int`s, because Java passes copies of values into methods.
+- Swap without a temp using a sum: `x = x + y; y = x - y; x = x - y;`. `x` briefly holds both numbers. Writing out a table of the values after each line makes it click.
+- In real code, prefer the `temp` version because it's clearer. The `+`/`-` trick is a puzzle.
+- IntelliJ's "Suspicious name combination" is a warning (yellow), not an error (red). It flags `x = y` because x/y usually mean coordinates. Here it's on purpose, so ignore it, or suppress it with ⌥↩.
