@@ -174,3 +174,18 @@
 - Java does `&&` before `||` (like `*` before `+`), so `a && b || c` means `(a && b) || c`. Brackets are still worth adding so the grouping is obvious.
 - With `||`, Java skips the right side if the left is already true; with `&&`, it skips it if the left is already false.
 - Test with the given years (2000, 1900, 2024, 2023). They cover each branch of the rule.
+
+## Q13 – Day of the Week
+
+**What I asked**
+- Walk me through `switch` syntax, I forgot.
+- Can you check my Q13? (Only `case 1` had a `break`, so 2 printed Tuesday through Sunday plus Unknown.)
+- Is it right now?
+- What would it look like with the arrow syntax?
+
+**What I learnt**
+- `switch (value) { case 1: ... break; default: ... }`: each `case` ends with a colon, and `default` runs when nothing matches, like the final `else`.
+- Forgetting `break` means fall-through: Java keeps running every case below the match until it hits a `break` or the closing `}`.
+- Arrow form (Java 14+): `case 1 -> ...;` runs only that line, so there's no `break` and no fall-through.
+- An arrow switch can give back a value: `String day = switch (number) { case 1 -> "Monday"; ... default -> "Unknown"; };`. `default` is required there, and there's a `;` after the `}`.
+- Test every case plus something outside the range (0, 8) to check each prints exactly one line.
