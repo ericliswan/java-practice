@@ -160,3 +160,17 @@
 - Put the invalid check first. Otherwise `grade >= 90` catches 150 before the check runs.
 - Match the question's output exactly (`Invalid score`, `F`).
 - Test the boundaries: `100`, `0`, `60`, `59`, `101`, `-1`.
+
+## Q12 – Leap Year
+
+**What I asked**
+- I'm a bit stuck on Q12. (Ended up overthinking it.)
+- Can you check my Q12? (It printed `no` for every year.)
+- Is it right now?
+
+**What I learnt**
+- Turn each part of the rule into a check first (`year % 4 == 0`, `year % 100 != 0`, `year % 400 == 0`), then join them with `&&`/`||` the way the sentence reads. `!=` means "not equal".
+- Joining all three with `&&` can never be true: anything divisible by 400 is also divisible by 100. The rule has an "or" in it.
+- Java does `&&` before `||` (like `*` before `+`), so `a && b || c` means `(a && b) || c`. Brackets are still worth adding so the grouping is obvious.
+- With `||`, Java skips the right side if the left is already true; with `&&`, it skips it if the left is already false.
+- Test with the given years (2000, 1900, 2024, 2023). They cover each branch of the rule.
