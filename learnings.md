@@ -147,3 +147,16 @@
 - Test ties and negatives, not just three different numbers.
 - Comparisons (`>=`) happen before `&&`, so `a >= b && a >= c` needs no extra brackets. Keep the bracket style consistent.
 - ⌥⌘L in IntelliJ reformats code (indentation, blank lines).
+
+## Q11 – Grade Calculator
+
+**What I asked**
+- Can you check my Q11? (No out-of-range check, and it printed `Fail` instead of `F`.)
+- Can you check it again after adding the range check?
+
+**What I learnt**
+- Order the `else if` checks from highest to lowest (`>= 90`, then `>= 80`...) so each one only needs a single comparison.
+- `||` means "or": the condition is true if either side is true. `grade < 0 || grade > 100` catches anything outside 0–100.
+- Put the invalid check first. Otherwise `grade >= 90` catches 150 before the check runs.
+- Match the question's output exactly (`Invalid score`, `F`).
+- Test the boundaries: `100`, `0`, `60`, `59`, `101`, `-1`.
