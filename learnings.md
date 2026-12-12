@@ -228,3 +228,12 @@
 **What I learnt**
 - Java has no `pass`: an empty `{ }` works, or just leave off the `else`.
 - Check the most specific case ("both") first, since an `if`/`else if` chain stops at the first match.
+
+## Q18 – Factorial
+
+**What I asked**
+- What's up with my Q18? (It printed 0 for everything.)
+
+**What I learnt**
+- Running product: start the total at `1` and the loop at `i = 1`. Any `* 0` turns the total into 0 for good.
+- `int` overflows past ~2.1 billion and wraps around (13! comes out wrong, 20! negative). `long` holds up to 20!.
