@@ -201,3 +201,12 @@
 - `for (start; condition; step)`: parts split by `;`. Use `<=` to include the last number.
 - `while (condition)`: set the counter before the loop, `i++` inside it. Forget `i++` and it never stops.
 - A `for` loop's `i` only exists inside it, so `i` can be declared again after.
+
+## Q15 – Multiplication Table
+
+**What I asked**
+- Can you check my Q15?
+
+**What I learnt**
+- Looping `i = 0; i < 12` with `i + 1` gives the same as `i = 1; i <= 12` with `i`. Either works, it's a style choice.
+- Build a full line with `+`: `n + " x " + i + " = " + (n * i)`.
