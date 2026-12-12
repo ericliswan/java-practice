@@ -210,3 +210,11 @@
 **What I learnt**
 - Looping `i = 0; i < 12` with `i + 1` gives the same as `i = 1; i <= 12` with `i`. Either works, it's a style choice.
 - Build a full line with `+`: `n + " x " + i + " = " + (n * i)`.
+
+## Q16 – Sum of 1 to N
+
+**What I asked**
+- Can you check it?
+
+**What I learnt**
+- Running total: `int sum = 0;` before the loop, `sum += i;` inside it.
