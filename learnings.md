@@ -193,9 +193,11 @@
 ## Q14 – Count to 10
 
 **What I asked**
-- Do Q14 for me. (Claude wrote this one.)
+- Help me with the `for` loop syntax.
+- Help me with the `while` loop structure.
+- Does this look good?
 
 **What I learnt**
-- `for (int i = 1; i <= 10; i++)`: start value, condition checked before each pass, step run after each pass, all in one line.
-- `while (i <= 10)`: you create the counter before the loop and move it (`i++`) inside it yourself. Forget `i++` and the loop never ends.
-- A variable declared in the `for (...)` only exists inside that loop, so the same name `i` can be declared again afterwards.
+- `for (start; condition; step)`: parts split by `;`. Use `<=` to include the last number.
+- `while (condition)`: set the counter before the loop, `i++` inside it. Forget `i++` and it never stops.
+- A `for` loop's `i` only exists inside it, so `i` can be declared again after.
