@@ -218,3 +218,13 @@
 
 **What I learnt**
 - Running total: `int sum = 0;` before the loop, `sum += i;` inside it.
+
+## Q17 – FizzBuzz
+
+**What I asked**
+- How do I do `pass` in Java?
+- Is this the most optimal way to structure the if statement?
+
+**What I learnt**
+- Java has no `pass`: an empty `{ }` works, or just leave off the `else`.
+- Check the most specific case ("both") first, since an `if`/`else if` chain stops at the first match.
