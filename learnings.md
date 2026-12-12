@@ -233,7 +233,8 @@
 
 **What I asked**
 - What's up with my Q18? (It printed 0 for everything.)
+- Is this better now? (Switched to `long`.)
 
 **What I learnt**
 - Running product: start the total at `1` and the loop at `i = 1`. Any `* 0` turns the total into 0 for good.
-- `int` overflows past ~2.1 billion and wraps around (13! comes out wrong, 20! negative). `long` holds up to 20!.
+- `int` overflows past ~2.1 billion and wraps around (13! is wrong). `long` is right up to 20!, then 21! overflows too.
