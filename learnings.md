@@ -238,3 +238,14 @@
 **What I learnt**
 - Running product: start the total at `1` and the loop at `i = 1`. Any `* 0` turns the total into 0 for good.
 - `int` overflows past ~2.1 billion and wraps around (13! is wrong). `long` is right up to 20!, then 21! overflows too.
+
+## Q19 – Guess the Number
+
+**What I asked**
+- Can you check my Q19? (Random number had no range, guesses weren't counted, then a missing `;`.)
+- Is there a better way I could have done this?
+
+**What I learnt**
+- `new Random().nextInt(100) + 1` gives 1–100. `nextInt()` with no bound gives any `int`.
+- `while (true)` + `break` loops until you stop it. A `do-while` runs at least once and checks the condition at the end.
+- If every branch does the same thing (`guesses += 1`), do it once before the `if`.
