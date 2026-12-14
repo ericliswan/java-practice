@@ -249,3 +249,12 @@
 - `new Random().nextInt(100) + 1` gives 1–100. `nextInt()` with no bound gives any `int`.
 - `while (true)` + `break` loops until you stop it. A `do-while` runs at least once and checks the condition at the end.
 - If every branch does the same thing (`guesses += 1`), do it once before the `if`.
+
+## Q20 – Triangle Pattern
+
+**What I asked**
+- Not sure how to fix my Q20. (`"*" * i` doesn't compile.)
+
+**What I learnt**
+- Java can't multiply a `String`. Use `"*".repeat(i)`, or an inner loop with `print` and a `println()` at the end of each row.
+- Start `i` at 1 with `<= n` so the first row has 1 star, not 0.
