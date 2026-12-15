@@ -270,3 +270,15 @@
 - To reverse, loop backwards from `word.length() - 1` down to `i >= 0`.
 - `StringBuilder.append()` builds a string in a loop without making a new `String` every pass.
 - `scanner.close()` after the last read. Closing it also closes `System.in`, so do it only once.
+
+## Q22 – Palindrome Check
+
+**What I asked**
+- Why can't I do `word == result`? (`String` vs `StringBuilder`.)
+- What's wrong now? (Called `result.toString();` on its own line, always printed No.)
+- Should be good now? (`Racecar` still said No.)
+
+**What I learnt**
+- `==` checks if two objects are the same object. Use `.equals()` to compare a `String`'s contents.
+- `toString()` returns a new `String`. Store it or use it directly, or it's thrown away.
+- `equalsIgnoreCase()` compares while ignoring upper/lower case. Java variables use camelCase.
