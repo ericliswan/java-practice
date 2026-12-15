@@ -258,3 +258,15 @@
 **What I learnt**
 - Java can't multiply a `String`. Use `"*".repeat(i)`, or an inner loop with `print` and a `println()` at the end of each row.
 - Start `i` at 1 with `<= n` so the first row has 1 star, not 0.
+
+## Q21 – Reverse a String
+
+**What I asked**
+- Can you look through my Q21? (Loop went front to back, so it just copied the word.)
+- How do I close a `Scanner`? Didn't know I needed to.
+- Is this good now?
+
+**What I learnt**
+- To reverse, loop backwards from `word.length() - 1` down to `i >= 0`.
+- `StringBuilder.append()` builds a string in a loop without making a new `String` every pass.
+- `scanner.close()` after the last read. Closing it also closes `System.in`, so do it only once.
