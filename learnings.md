@@ -282,3 +282,14 @@
 - `==` checks if two objects are the same object. Use `.equals()` to compare a `String`'s contents.
 - `toString()` returns a new `String`. Store it or use it directly, or it's thrown away.
 - `equalsIgnoreCase()` compares while ignoring upper/lower case. Java variables use camelCase.
+
+## Q23 – Count Vowels
+
+**What I asked**
+- Help me fix my Q23, I don't know the syntax. (`[ ]` array, missing `;`, `is in`.)
+- Is there a better way I could have written this?
+
+**What I learnt**
+- Java array literals use `{ }`, and there's no `in` operator. `"aeiou".indexOf(c) != -1` checks if `c` is in a string.
+- `char` (`'a'`) and `String` (`"a"`) are different types and never match each other.
+- A for-each loop, `for (char c : sentence.toCharArray())`, goes through each character without an index.
