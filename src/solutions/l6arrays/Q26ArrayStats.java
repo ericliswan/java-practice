@@ -8,15 +8,15 @@ public class Q26ArrayStats {
         int min = nums[0];
         int max = nums[0];
 
-        for (int i = 0; i < nums.length; i++) {
-            sum += nums[i];
+        for (int n : nums) {
+            sum += n;
 
-            if (nums[i] > max) {
-                max = nums[i];
+            if (n > max) {
+                max = n;
             }
 
-            if (nums[i] < min) {
-                min = nums[i];
+            if (n < min) {
+                min = n;
             }
         }
 
