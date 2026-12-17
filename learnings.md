@@ -315,3 +315,15 @@
 - Java reuses identical string literals, so `"Hello" == "Hello"` is true by luck. `new String("Hello")` makes a separate object, and `==` is false.
 - `==` checks for the same object, `.equals()` checks for the same text. Always use `.equals()` for strings.
 - Wrap comparisons in brackets when joining with `+`: `"label " + (a == b)`.
+
+## Q26 – Array Stats
+
+**What I asked**
+- How do I get the first item in `nums`, like `nums[0]`? (Had `nums[i]` before the loop, where `i` didn't exist yet.)
+- Should be done? (Used `i` instead of `nums[i]`, so got sum 15.)
+- Is `for (int n : nums)` the same as Python's `for n in nums`?
+
+**What I learnt**
+- `i` is the position, `nums[i]` is the value. Start `min` and `max` at `nums[0]`, not 0.
+- A loop variable like `i` only exists inside its loop.
+- `for (int n : nums)` is Java's `for n in nums`. Use it when you don't need the index.
