@@ -293,3 +293,14 @@
 - Java array literals use `{ }`, and there's no `in` operator. `"aeiou".indexOf(c) != -1` checks if `c` is in a string.
 - `char` (`'a'`) and `String` (`"a"`) are different types and never match each other.
 - A for-each loop, `for (char c : sentence.toCharArray())`, goes through each character without an index.
+
+## Q24 – Word Count
+
+**What I asked**
+- I'm unsure about my syntax in Q24. (`for` loop missing `i++`, `.length()` on an array.)
+- Check now? (Works, but extra spaces give wrong counts.)
+
+**What I learnt**
+- A `for` loop needs all three parts: start; condition; step.
+- Strings use `.length()`, arrays use `.length` with no brackets.
+- `split(" ")` gives an array of words, so `.length` is the word count, no loop needed.
