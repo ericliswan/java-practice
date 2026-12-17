@@ -1,4 +1,4 @@
-package answers;
+package solutions.l5strings;
 
 import java.util.Scanner;
 

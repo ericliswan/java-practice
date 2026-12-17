@@ -1,4 +1,4 @@
-package answers;
+package solutions.l4loops;
 
 public class Q17FizzBuzz {
     public static void main(String[] args) {

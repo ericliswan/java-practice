@@ -1,4 +1,4 @@
-package answers;
+package solutions.l1basics;
 
 public class Q04TemperatureConverter {
     public static void main(String[] args) {

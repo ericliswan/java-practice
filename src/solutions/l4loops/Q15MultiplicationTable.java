@@ -1,18 +1,17 @@
-package answers;
+package solutions.l4loops;
 
 import java.util.Scanner;
 
-public class Q16SumOf1ToN {
+public class Q15MultiplicationTable {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter a number: ");
         int number = scanner.nextInt();
 
-        int sum = 0;
-        for (int i = 0; i <= number; i++) {
-            sum += i;
+        for (int i = 0; i < 12; i++) {
+            int multiplied = number * (i + 1);
+            System.out.println(multiplied);
         }
 
-        System.out.println(sum);
     }
 }

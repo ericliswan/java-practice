@@ -1,4 +1,4 @@
-package answers;
+package solutions.l3conditionals;
 
 
 import java.util.Scanner;

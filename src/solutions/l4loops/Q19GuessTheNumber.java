@@ -1,4 +1,4 @@
-package answers;
+package solutions.l4loops;
 
 import java.util.Scanner;
 import java.util.Random;

@@ -1,6 +1,6 @@
 # Java practice repo
 
-The user is learning Java basics by working through `questions.md`. Answers go in `src/answers/` (package `answers`), one class per question named `QNN<Title>` (e.g. `Q01HelloWorld`).
+The user is learning Java basics by working through `questions.md`. Answers go in `src/solutions/<level>/` (package `solutions.<level>`), one class per question named `QNN<Title>` (e.g. `src/solutions/l1basics/Q01HelloWorld.java`). One subfolder per level in `questions.md`, named `l<N><level>`: `l1basics`, `l2userinput`, `l3conditionals`, `l4loops`, `l5strings`, then `l6arrays`, `l7methods`, etc. Folder names are lowercase, with no hyphens and no leading digit, since they're Java package names.
 
 ## Workflow
 1. The user writes their own implementation of a question and asks Claude for feedback.

@@ -1,4 +1,4 @@
-package answers;
+package solutions.l2userinput;
 
 import java.util.Scanner;
 
