@@ -304,3 +304,14 @@
 - A `for` loop needs all three parts: start; condition; step.
 - Strings use `.length()`, arrays use `.length` with no brackets.
 - `split(" ")` gives an array of words, so `.length` is the word count, no loop needed.
+
+## Q25 – String Comparison
+
+**What I asked**
+- I'm not sure what to do for Q25.
+- Can you write over what I wrote? (Two literals made `==` print true, so no difference showed.)
+
+**What I learnt**
+- Java reuses identical string literals, so `"Hello" == "Hello"` is true by luck. `new String("Hello")` makes a separate object, and `==` is false.
+- `==` checks for the same object, `.equals()` checks for the same text. Always use `.equals()` for strings.
+- Wrap comparisons in brackets when joining with `+`: `"label " + (a == b)`.
