@@ -348,3 +348,14 @@
 - `break` exits only the innermost loop. An `if` is not a loop.
 - A `for` loop already visits every element, so the extra `while` wasn't needed.
 - Set a `found` flag inside the loop and check it after the loop to print `-1`.
+
+## Q29 – Count Occurrences
+
+**What I asked**
+- Check my Q29. (Correct first try.)
+- What's the for-each loop, and is it the same as an enhanced for?
+
+**What I learnt**
+- No `break` when counting: every element has to be checked.
+- For-each and enhanced for are the same loop: `for (int n : array)` gives each value, no index.
+- For-each can't give the index or change the array (`n` is a copy), so use a normal `for` for those.
