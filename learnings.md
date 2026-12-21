@@ -359,3 +359,15 @@
 - No `break` when counting: every element has to be checked.
 - For-each and enhanced for are the same loop: `for (int n : array)` gives each value, no index.
 - For-each can't give the index or change the array (`n` is a copy), so use a normal `for` for those.
+
+## Q30 – Second Largest
+
+**What I asked**
+- Does Java have global variables, so I can use a variable from inside a loop outside it?
+- Is my Q30 good? (Starting `secondLargest` at `array[0]` broke when the largest came first.)
+- Should I loop to find the smallest value first?
+
+**What I learnt**
+- A variable only exists inside the `{ }` it's declared in. Declare it before the loop to use it after.
+- Start `secondLargest` at `Integer.MIN_VALUE`, not `array[0]`, so any number can beat it.
+- Test with the array in a different order to catch bugs that depend on the order.
