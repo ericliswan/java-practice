@@ -6,8 +6,15 @@ public class Q29CountOccurrences {
         int numToCount = 4;
         int count = 0;
 
-        for (int i = 0; i < array.length; i++) {
-            if (array[i] == numToCount) {
+//        for (int i = 0; i < array.length; i++) {
+//            if (array[i] == numToCount) {
+//                count++;
+//            }
+//        }
+
+        // enhanced for loop aka for each loop version
+        for (int i : array) {
+            if (i == numToCount) {
                 count++;
             }
         }
