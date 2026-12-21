@@ -13,8 +13,8 @@ public class Q29CountOccurrences {
 //        }
 
         // enhanced for loop aka for each loop version
-        for (int i : array) {
-            if (i == numToCount) {
+        for (int n : array) {
+            if (n == numToCount) {
                 count++;
             }
         }
