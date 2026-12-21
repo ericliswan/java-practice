@@ -371,3 +371,14 @@
 - A variable only exists inside the `{ }` it's declared in. Declare it before the loop to use it after.
 - Start `secondLargest` at `Integer.MIN_VALUE`, not `array[0]`, so any number can beat it.
 - Test with the array in a different order to catch bugs that depend on the order.
+
+## Q31 – isPrime
+
+**What I asked**
+- How do I approach Q31?
+- Check my Q31. (`n <= 2` returned true, so 0 and 1 printed as prime; loop ran 0–49 instead of 1–50.)
+
+**What I learnt**
+- A method has a return type, name and inputs, e.g. `static boolean isPrime(int n)`. `return` ends it straight away.
+- Primes are greater than 1 with exactly two divisors, so 0 and 1 are not prime.
+- Return `false` as soon as a divisor is found, and `true` after the loop if none was.
