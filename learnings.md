@@ -338,3 +338,13 @@
 - Java arrays have a fixed size and no `.append()`. You can only set slots by index: `arr[i] = x`.
 - Reverse in place by swapping `array[i]` with `array[length - 1 - i]`, stopping halfway.
 - Print arrays with `Arrays.toString(array)`, not `println(array)`.
+
+## Q28 – Find an Element
+
+**What I asked**
+- My `break` didn't exit the `while` loop, so `-1` printed even when the element was found. (The `-1` line ran after the `for` with no check, and the `while` looped forever when not found.)
+
+**What I learnt**
+- `break` exits only the innermost loop. An `if` is not a loop.
+- A `for` loop already visits every element, so the extra `while` wasn't needed.
+- Set a `found` flag inside the loop and check it after the loop to print `-1`.
