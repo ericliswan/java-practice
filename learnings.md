@@ -327,3 +327,14 @@
 - `i` is the position, `nums[i]` is the value. Start `min` and `max` at `nums[0]`, not 0.
 - A loop variable like `i` only exists inside its loop.
 - `for (int n : nums)` is Java's `for n in nums`. Use it when you don't need the index.
+
+## Q27 – Reverse an Array
+
+**What I asked**
+- Why is my Q27 incorrect? (Used `.append()` on an array, started the loop at `array.length`, printed the array directly.)
+- How do I do this in Java? In Python I'd loop backwards and append to a new list.
+
+**What I learnt**
+- Java arrays have a fixed size and no `.append()`. You can only set slots by index: `arr[i] = x`.
+- Reverse in place by swapping `array[i]` with `array[length - 1 - i]`, stopping halfway.
+- Print arrays with `Arrays.toString(array)`, not `println(array)`.
